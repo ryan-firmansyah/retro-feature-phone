@@ -51,4 +51,4 @@ FAT32. Folder `/RETROPHONE/...` dibuat otomatis saat boot. Untuk jam via interne
 
 ## Lisensi
 
-Belum ada berkas lisensi, sehingga secara bawaan semua hak dipegang pemilik repositori. Library pihak ketiga (LovyanGFX, LVGL, ArduinoJson) diunduh PlatformIO saat build dan memakai lisensinya masing-masing.
+Kode proyek ini berlisensi [MIT](LICENSE). Library pihak ketiga (LovyanGFX, LVGL, ArduinoJson) diunduh PlatformIO saat build dan memakai lisensinya masing-masing.
