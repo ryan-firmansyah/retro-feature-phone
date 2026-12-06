@@ -1,0 +1,4 @@
+# Artefak build PlatformIO dan pengaturan editor lokal (berisi path pribadi)
+.pio/
+.vscode/
+.cache/
